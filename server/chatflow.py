@@ -4,8 +4,8 @@ import uuid
 
 class chatflow:
     def __init__(self):
-        self.api_key = 'app-enEmPFPjqvmvdPpzxQhWmE0d'
-        self.base_url = "http://localhost/v1"
+        self.api_key = 'your_api_key'
+        self.base_url = "your_url"
 
     def get_full_result(self, query: str) -> str:
         """
